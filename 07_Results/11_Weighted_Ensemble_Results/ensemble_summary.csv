@@ -1,0 +1,2 @@
+ensemble,test_images,correct,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,alpha_s,alpha_m,imgsz,device,elapsed_minutes
+YOLO26s_HV_TTA + YOLO26m_HV_TTA,216,181,0.8379629629629629,0.85160243671616,0.8382975024189647,0.8434719388279365,0.8430919885558507,0.8379629629629629,0.8393484858831345,0.5,0.5,640,mps,0.5132166504859924

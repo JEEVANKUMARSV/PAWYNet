@@ -1,0 +1,5 @@
+,Predicted_Early Cataract,Predicted_Mature Cataract,Predicted_Medium Cataract,Predicted_No Cataract
+Actual_Early Cataract,50,0,10,4
+Actual_Mature Cataract,0,33,6,0
+Actual_Medium Cataract,9,1,42,1
+Actual_No Cataract,4,0,0,56
