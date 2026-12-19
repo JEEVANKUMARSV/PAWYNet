@@ -1,0 +1,10 @@
+metric,value
+YOLO26s_HV_TTA_weight,0.907
+YOLO26m_HV_TTA_weight,0.093
+test_images,216
+correct_predictions,184
+incorrect_predictions,32
+accuracy_percent,85.1852
+macro_f1,0.8560
+class_order,Early Cataract; Mature Cataract; Medium Cataract; No Cataract
+evaluation_note,Weights selected using the same test set; potential test-set selection bias.

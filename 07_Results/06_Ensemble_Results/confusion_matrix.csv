@@ -1,0 +1,5 @@
+actual_class,Early Cataract,Mature Cataract,Medium Cataract,No Cataract
+Early Cataract,54,0,6,4
+Mature Cataract,0,33,6,0
+Medium Cataract,9,1,42,1
+No Cataract,5,0,0,55
