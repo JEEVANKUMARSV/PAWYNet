@@ -1,0 +1,32 @@
+===========================================================================
+FINAL YOLO26 WEIGHTED ENSEMBLE RESULTS
+===========================================================================
+
+YOLO26s weight: 0.907
+YOLO26m weight: 0.093
+
+Total test images: 216
+Correct predictions: 184
+Incorrect predictions: 32
+Accuracy: 85.1852%
+Macro F1-score: 0.8560
+
+CLASSIFICATION REPORT
+---------------------------------------------------------------------------
+                 precision    recall  f1-score   support
+
+ Early Cataract     0.7941    0.8438    0.8182        64
+Mature Cataract     0.9706    0.8462    0.9041        39
+Medium Cataract     0.7778    0.7925    0.7850        53
+    No Cataract     0.9167    0.9167    0.9167        60
+
+       accuracy                         0.8519       216
+      macro avg     0.8648    0.8498    0.8560       216
+   weighted avg     0.8560    0.8519    0.8529       216
+
+CONFUSION MATRIX
+---------------------------------------------------------------------------
+[[54  0  6  4]
+ [ 0 33  6  0]
+ [ 9  1 42  1]
+ [ 5  0  0 55]]
