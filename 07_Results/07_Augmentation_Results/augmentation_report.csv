@@ -1,0 +1,5 @@
+class,original_training_images,augmentation_target,final_training_images,target_reached
+Early Cataract,227,173,400,True
+Mature Cataract,199,201,400,True
+Medium Cataract,191,209,400,True
+No Cataract,209,191,400,True
