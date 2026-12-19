@@ -1,0 +1,13 @@
+configuration,actual_class,Predicted_Early Cataract,Predicted_Mature Cataract,Predicted_Medium Cataract,Predicted_No Cataract
+S70_M30,Early Cataract,50,0,10,4
+S70_M30,Mature Cataract,0,33,6,0
+S70_M30,Medium Cataract,9,1,42,1
+S70_M30,No Cataract,5,0,0,55
+S80_M20,Early Cataract,52,0,8,4
+S80_M20,Mature Cataract,0,33,6,0
+S80_M20,Medium Cataract,9,1,42,1
+S80_M20,No Cataract,5,0,0,55
+S90_M10,Early Cataract,53,0,7,4
+S90_M10,Mature Cataract,0,33,6,0
+S90_M10,Medium Cataract,9,1,42,1
+S90_M10,No Cataract,5,0,0,55
